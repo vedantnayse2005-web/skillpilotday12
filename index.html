@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wayfarer — Field Notes, Vol. 04</title>
+  <meta name="description" content="Wayfarer Field Notes is a slow-travel photo journal: twelve responsive, lazily loaded photographs of mountains, forests, coastlines and deserts, with a full-screen lightbox.">
+  <meta name="theme-color" content="#f3eee4">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to the gallery</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Wayfarer Field Notes — back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand__name">Wayfarer</span>
+        <span class="brand__tag">Field Notes</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="site-header__meta">
+        <span class="edition">Vol. 04 <span aria-hidden="true">—</span> 2026</span>
+        <a class="btn btn--small" href="#gallery">
+          <span>Explore</span>
+          <span class="btn__icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero__eyebrow">
+          <span class="hero__eyebrow-mark" aria-hidden="true"></span>
+          A slow-travel photo journal
+        </p>
+
+        <div class="hero__headline">
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line">Chase the light.</span>
+            <span class="hero__line hero__line--accent"><em>Find the quiet.</em></span>
+          </h1>
+
+          <div class="hero__stamp" aria-hidden="true">
+            <svg class="hero__stamp-ring" viewBox="0 0 160 160">
+              <defs>
+                <path id="stamp-circle" d="M80,80 m-61,0 a61,61 0 1,1 122,0 a61,61 0 1,1 -122,0"/>
+              </defs>
+              <circle cx="80" cy="80" r="78" fill="#f6f1e7" stroke="rgba(22,32,25,.2)" stroke-width="1"/>
+              <circle cx="80" cy="80" r="44" fill="none" stroke="rgba(22,32,25,.18)" stroke-width="1" stroke-dasharray="2 5"/>
+              <text font-family="Manrope, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="currentColor">
+                <textPath href="#stamp-circle" startOffset="0">TWELVE FRAMES · FOUR LANDSCAPES · ONE SLOW LOOK · </textPath>
+              </text>
+            </svg>
+            <span class="hero__stamp-core">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__lower">
+          <p class="hero__lede">Twelve frames from the edge of the map — high passes, the hush of old forests, restless shorelines and desert light. Scroll slowly. Stay a while.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#gallery">
+              <span>Explore the collection</span>
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <dl class="hero__figures">
+              <div class="stat">
+                <dt class="stat__label">Frames</dt>
+                <dd class="stat__num">12</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat__label">Landscapes</dt>
+                <dd class="stat__num">04</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat__label">Rules</dt>
+                <dd class="stat__num">01</dd>
+              </div>
+            </dl>
+            <p class="hero__aside-note">Slow down.<br>Look twice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker">
+        <div class="ticker__track">
+        <div class="ticker__group">
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Mountain mornings <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Salt-air afternoons <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Forest silence <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+          <span class="ticker__item">Desert light <svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg></span>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__main">
+            <p class="kicker">
+              <span class="kicker__num">01</span>
+              <span class="kicker__line" aria-hidden="true"></span>
+              The collection
+            </p>
+            <h2 class="section-title" id="gallery-title">Places that make you <em>pause.</em></h2>
+          </div>
+          <p class="section-lede">From first light on high passes to the last ember of a desert dusk. Click any frame to step inside — then meander at your own pace.</p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filters" role="group" aria-label="Filter photographs by landscape">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">
+              <span>All</span><span class="filter__count" aria-hidden="true">12</span>
+            </button>
+            <button class="filter" type="button" data-filter="mountains" aria-pressed="false">
+              <span>Mountains</span><span class="filter__count" aria-hidden="true">3</span>
+            </button>
+            <button class="filter" type="button" data-filter="forests" aria-pressed="false">
+              <span>Forests</span><span class="filter__count" aria-hidden="true">3</span>
+            </button>
+            <button class="filter" type="button" data-filter="coast" aria-pressed="false">
+              <span>Coast</span><span class="filter__count" aria-hidden="true">3</span>
+            </button>
+            <button class="filter" type="button" data-filter="desert" aria-pressed="false">
+              <span>Desert</span><span class="filter__count" aria-hidden="true">3</span>
+            </button>
+          </div>
+          <p class="gallery-count" id="gallery-count" role="status" aria-live="polite">Showing all 12 photographs</p>
+        </div>
+
+        <div class="gallery" id="gallery-grid">
+          <article class="photo-card" data-category="mountains" data-index="0" style="--order: 0">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Above the Sea of Clouds, Swiss Alps, Switzerland.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/alpine-dawn-480.avif 480w, assets/images/alpine-dawn-960.avif 960w, assets/images/alpine-dawn-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/alpine-dawn-480.webp 480w, assets/images/alpine-dawn-960.webp 960w, assets/images/alpine-dawn-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/alpine-dawn-960.jpg" srcset="assets/images/alpine-dawn-480.jpg 480w, assets/images/alpine-dawn-960.jpg 960w, assets/images/alpine-dawn-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Snow-dusted alpine peaks rising above a thick blanket of clouds at sunrise." width="2400" height="1600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Mountains</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Above the Sea of Clouds</h3>
+                <p class="photo-card__place">Swiss Alps, Switzerland</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">01</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="forests" data-index="1" style="--order: 1">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: The Green Cathedral, Columbia River Gorge, Oregon.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/green-cathedral-480.avif 480w, assets/images/green-cathedral-960.avif 960w, assets/images/green-cathedral-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/green-cathedral-480.webp 480w, assets/images/green-cathedral-960.webp 960w, assets/images/green-cathedral-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/green-cathedral-960.jpg" srcset="assets/images/green-cathedral-480.jpg 480w, assets/images/green-cathedral-960.jpg 960w, assets/images/green-cathedral-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="A tall waterfall framed by lush green forest, with a stone footbridge crossing in front of it." width="2400" height="3600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Forests</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">The Green Cathedral</h3>
+                <p class="photo-card__place">Columbia River Gorge, Oregon</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">02</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="coast" data-index="2" style="--order: 2">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: First Light, Emerald Coast, Gulf Coast, Florida.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/emerald-shore-480.avif 480w, assets/images/emerald-shore-960.avif 960w, assets/images/emerald-shore-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/emerald-shore-480.webp 480w, assets/images/emerald-shore-960.webp 960w, assets/images/emerald-shore-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/emerald-shore-960.jpg" srcset="assets/images/emerald-shore-480.jpg 480w, assets/images/emerald-shore-960.jpg 960w, assets/images/emerald-shore-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Gentle turquoise waves washing onto a pale sandy beach beneath a soft pastel sunrise." width="2400" height="1595" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Coast</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">First Light, Emerald Coast</h3>
+                <p class="photo-card__place">Gulf Coast, Florida</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">03</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="mountains" data-index="3" style="--order: 3">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Where the Valley Opens, Banff National Park, Canada.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/painted-valley-480.avif 480w, assets/images/painted-valley-960.avif 960w, assets/images/painted-valley-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/painted-valley-480.webp 480w, assets/images/painted-valley-960.webp 960w, assets/images/painted-valley-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/painted-valley-960.jpg" srcset="assets/images/painted-valley-480.jpg 480w, assets/images/painted-valley-960.jpg 960w, assets/images/painted-valley-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="An alpine valley with a calm lake, evergreen forest and rugged, snow-streaked mountains under a blue sky." width="2400" height="1600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Mountains</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Where the Valley Opens</h3>
+                <p class="photo-card__place">Banff National Park, Canada</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">04</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="desert" data-index="4" style="--order: 4">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Sea of Sand, Sahara Desert, Morocco.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/sea-of-sand-480.avif 480w, assets/images/sea-of-sand-960.avif 960w, assets/images/sea-of-sand-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/sea-of-sand-480.webp 480w, assets/images/sea-of-sand-960.webp 960w, assets/images/sea-of-sand-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/sea-of-sand-960.jpg" srcset="assets/images/sea-of-sand-480.jpg 480w, assets/images/sea-of-sand-960.jpg 960w, assets/images/sea-of-sand-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Golden sand dunes with wind-rippled ridges glowing beneath a hazy desert sun." width="2400" height="1600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Desert</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Sea of Sand</h3>
+                <p class="photo-card__place">Sahara Desert, Morocco</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">05</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="coast" data-index="5" style="--order: 5">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Afterglow, Big Sur, California.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/afterglow-480.avif 480w, assets/images/afterglow-960.avif 960w, assets/images/afterglow-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/afterglow-480.webp 480w, assets/images/afterglow-960.webp 960w, assets/images/afterglow-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/afterglow-960.jpg" srcset="assets/images/afterglow-480.jpg 480w, assets/images/afterglow-960.jpg 960w, assets/images/afterglow-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="A dramatic pink and blue twilight sky reflected over a rocky shoreline with distant lights on the horizon." width="2400" height="1600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Coast</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Afterglow</h3>
+                <p class="photo-card__place">Big Sur, California</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">06</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="coast" data-index="6" style="--order: 6">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Salt & Starlight, Oregon Coast, USA.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/open-water-480.avif 480w, assets/images/open-water-960.avif 960w, assets/images/open-water-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/open-water-480.webp 480w, assets/images/open-water-960.webp 960w, assets/images/open-water-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/open-water-960.jpg" srcset="assets/images/open-water-480.jpg 480w, assets/images/open-water-960.jpg 960w, assets/images/open-water-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="A close-up of a small ocean wave cresting and splashing in soft golden light, with a pale sky behind it." width="2400" height="3595" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Coast</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Salt & Starlight</h3>
+                <p class="photo-card__place">Oregon Coast, USA</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">07</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="forests" data-index="7" style="--order: 7">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Skywalk, North Vancouver, British Columbia.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/canopy-walk-480.avif 480w, assets/images/canopy-walk-960.avif 960w, assets/images/canopy-walk-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/canopy-walk-480.webp 480w, assets/images/canopy-walk-960.webp 960w, assets/images/canopy-walk-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/canopy-walk-960.jpg" srcset="assets/images/canopy-walk-480.jpg 480w, assets/images/canopy-walk-960.jpg 960w, assets/images/canopy-walk-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="A narrow wooden suspension bridge with metal railings leading into a dense, misty green forest." width="2400" height="1600" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Forests</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Skywalk</h3>
+                <p class="photo-card__place">North Vancouver, British Columbia</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">08</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="mountains" data-index="8" style="--order: 8">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Written in Starlight, Dolomites, Italy.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/starlit-summit-480.avif 480w, assets/images/starlit-summit-960.avif 960w, assets/images/starlit-summit-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/starlit-summit-480.webp 480w, assets/images/starlit-summit-960.webp 960w, assets/images/starlit-summit-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/starlit-summit-960.jpg" srcset="assets/images/starlit-summit-480.jpg 480w, assets/images/starlit-summit-960.jpg 960w, assets/images/starlit-summit-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Snow-covered mountain peaks silhouetted beneath a vivid purple and blue Milky Way night sky." width="2400" height="1601" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Mountains</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Written in Starlight</h3>
+                <p class="photo-card__place">Dolomites, Italy</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">09</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="forests" data-index="9" style="--order: 9">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Where the Light Lands, Black Forest, Germany.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/forest-light-480.avif 480w, assets/images/forest-light-960.avif 960w, assets/images/forest-light-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/forest-light-480.webp 480w, assets/images/forest-light-960.webp 960w, assets/images/forest-light-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/forest-light-960.jpg" srcset="assets/images/forest-light-480.jpg 480w, assets/images/forest-light-960.jpg 960w, assets/images/forest-light-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="A quiet dirt path winding through tall pine trees with warm golden sunlight filtering between the trunks." width="2400" height="1598" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Forests</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Where the Light Lands</h3>
+                <p class="photo-card__place">Black Forest, Germany</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">10</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="desert" data-index="10" style="--order: 10">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Valley of the Giants, Monument Valley, Utah.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/valley-of-giants-480.avif 480w, assets/images/valley-of-giants-960.avif 960w, assets/images/valley-of-giants-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/valley-of-giants-480.webp 480w, assets/images/valley-of-giants-960.webp 960w, assets/images/valley-of-giants-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/valley-of-giants-960.jpg" srcset="assets/images/valley-of-giants-480.jpg 480w, assets/images/valley-of-giants-960.jpg 960w, assets/images/valley-of-giants-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Towering red sandstone buttes and mesas across an arid desert plain under a clear blue sky." width="2400" height="1590" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Desert</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Valley of the Giants</h3>
+                <p class="photo-card__place">Monument Valley, Utah</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">11</span>
+            </div>
+          </article>
+          <article class="photo-card" data-category="desert" data-index="11" style="--order: 11">
+            <button class="photo-card__trigger" type="button" data-lightbox-open>
+              <span class="sr-only">Open lightbox: Red Silence, Wadi Rum, Jordan.</span>
+              <picture>
+                <source type="image/avif" srcset="assets/images/red-silence-480.avif 480w, assets/images/red-silence-960.avif 960w, assets/images/red-silence-1800.avif 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <source type="image/webp" srcset="assets/images/red-silence-480.webp 480w, assets/images/red-silence-960.webp 960w, assets/images/red-silence-1800.webp 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw">
+                <img src="assets/images/red-silence-960.jpg" srcset="assets/images/red-silence-480.jpg 480w, assets/images/red-silence-960.jpg 960w, assets/images/red-silence-1800.jpg 1800w" sizes="(min-width: 1180px) 30vw, (min-width: 720px) 46vw, 94vw" alt="Jagged desert rock formations and red sand under a soft, hazy dusk sky." width="2400" height="1594" loading="lazy" decoding="async">
+              </picture>
+              <span class="photo-card__shade" aria-hidden="true"></span>
+              <span class="photo-card__tag" aria-hidden="true">Desert</span>
+              <span class="photo-card__action" aria-hidden="true">View frame
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M5 3h8v8"/></svg>
+              </span>
+            </button>
+            <div class="photo-card__meta">
+              <div class="photo-card__text">
+                <h3 class="photo-card__title">Red Silence</h3>
+                <p class="photo-card__place">Wadi Rum, Jordan</p>
+              </div>
+              <span class="photo-card__num" aria-hidden="true">12</span>
+            </div>
+          </article>
+          <aside class="gallery-outro" data-outro aria-label="End of collection">
+            <div class="gallery-outro__top">
+              <span class="gallery-outro__mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg>
+              </span>
+              <span class="gallery-outro__eyebrow">End of the trail</span>
+            </div>
+            <p class="gallery-outro__title">That's all twelve.<br><em>Now go get lost.</em></p>
+            <a class="gallery-outro__link" href="#top">
+              Back to the top
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13.5v-11M3.5 7 8 2.5 12.5 7"/></svg>
+            </a>
+          </aside>
+        </div>
+
+        <noscript>
+          <p class="noscript">JavaScript is switched off, so the filters and lightbox are taking a nap. The photographs are still yours to enjoy.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="manifesto" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="manifesto__top">
+          <p class="kicker kicker--light">
+            <span class="kicker__num">02</span>
+            <span class="kicker__line" aria-hidden="true"></span>
+            A note on the collection
+          </p>
+          <svg class="manifesto__compass" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width=".8"/>
+            <circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="2 5"/>
+            <path d="M50 10c2 26 14 38 40 40-26 2-38 14-40 40-2-26-14-38-40-40 26-2 38-14 40-40Z" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <div class="manifesto__grid">
+          <h2 class="manifesto__title" id="about-title">Go slowly.<br><em>Look closer.</em></h2>
+          <div class="manifesto__copy">
+            <p class="manifesto__lead">Wayfarer is a small, ongoing record of the places that make us stop scrolling and start noticing.</p>
+            <p>No bucket lists, no packed itineraries. Just twelve photographs made at the edges of the day, when the light is low and the world gets quiet. Open any frame, settle in, and let your eyes do the travelling.</p>
+            <a class="text-link" href="#gallery">
+              Back to the collection
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand brand--light" href="#top" aria-label="Wayfarer Field Notes — back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand__name">Wayfarer</span>
+      </a>
+      <p class="site-footer__credit">Photographs via <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>. Set in Instrument Serif &amp; Manrope.</p>
+      <p class="site-footer__copy">© 2026 Wayfarer Field Notes · Made for the slow scroll.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox overlay -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" hidden>
+    <div class="lightbox__shell">
+      <header class="lightbox__topbar">
+        <div class="brand brand--light" aria-label="Wayfarer Field Notes">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 0c.75 7.3 4.7 11.25 12 12-7.3.75-11.25 4.7-12 12-.75-7.3-4.7-11.25-12-12C7.3 11.25 11.25 7.3 12 0Z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand__name">Wayfarer</span>
+          <span class="brand__tag">Lightbox</span>
+        </div>
+
+        <p class="lightbox__counter" aria-hidden="true">
+          <span class="lightbox__counter-current" id="lightbox-current">01</span>
+          <span class="lightbox__counter-divider">/</span>
+          <span id="lightbox-total">12</span>
+        </p>
+
+        <button class="icon-button lightbox__close" id="lightbox-close" type="button" aria-label="Close lightbox">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>
+        </button>
+      </header>
+
+      <div class="lightbox__body">
+        <div class="lightbox__stage" id="lightbox-stage">
+          <div class="lightbox__canvas" id="lightbox-canvas">
+            <img class="lightbox__placeholder" id="lightbox-placeholder" alt="" aria-hidden="true" draggable="false">
+            <picture class="lightbox__picture">
+              <source id="lightbox-source-avif" type="image/avif" sizes="(min-width: 1081px) 60vw, 94vw">
+              <source id="lightbox-source-webp" type="image/webp" sizes="(min-width: 1081px) 60vw, 94vw">
+              <img class="lightbox__image" id="lightbox-image" sizes="(min-width: 1081px) 60vw, 94vw" alt="" draggable="false" decoding="async">
+            </picture>
+          </div>
+
+          <span class="lightbox__swipe" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 2 8l4 4M10 4l4 4-4 4"/></svg>
+            Swipe to explore
+          </span>
+
+          <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Previous photograph">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>
+          </button>
+          <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Next photograph">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+        </div>
+
+        <aside class="lightbox__aside">
+          <div class="lightbox__info">
+            <p class="lightbox__eyebrow" id="lightbox-eyebrow" data-category="mountains">
+              <span class="lightbox__dot" aria-hidden="true"></span>
+              <span id="lightbox-category">Mountains</span>
+            </p>
+            <h2 class="lightbox__title" id="lightbox-title">Above the Sea of Clouds</h2>
+            <p class="lightbox__description" id="lightbox-description">Before the valley wakes, the peaks catch the first ember of morning and hold it. For a few minutes, the whole range seems to hover.</p>
+            <dl class="lightbox__details">
+              <div>
+                <dt>Location</dt>
+                <dd id="lightbox-location">Swiss Alps, Switzerland</dd>
+              </div>
+              <div>
+                <dt>Frame</dt>
+                <dd id="lightbox-format">Landscape · 3:2</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="lightbox__set">
+            <div class="lightbox__set-head">
+              <span>In this set</span>
+              <span id="lightbox-set-count">12 frames</span>
+            </div>
+            <div class="lightbox__thumbs" id="lightbox-thumbs" role="group" aria-label="Photographs in this set"></div>
+          </div>
+
+          <p class="lightbox__hint" aria-hidden="true">
+            <span><kbd>←</kbd><kbd>→</kbd> Browse</span>
+            <span><kbd>Esc</kbd> Close</span>
+          </p>
+        </aside>
+      </div>
+
+      <p class="sr-only" id="lightbox-status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+  </div>
+</body>
+</html>
